@@ -1,0 +1,1 @@
+// Entrypoint del proyecto GraphQL
